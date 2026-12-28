@@ -4,10 +4,20 @@ A curated list of AI free softwares and tools.
 This is not a list of softwares not using AI in their development since it will be a very difficult and almost impossible list to find, If stated by the developers, it'll be indicated here.
 This is a list of softwares with zero [generative AI](https://en.wikipedia.org/wiki/Generative_AI) features (because they're now overly unnecessary forced into every piece of software).
 
-<!-- ![Alt Anti Generative AI Pixel Art](./images/anti_gen_ai_poster.png) -->
+![Alt Anti Generative AI Pixel Art](./images/anti_gen_ai_poster.png)
 
 ## Categories
-
+[Image Editing](#image-editing-softwares)  
+[Vector Illustration](#vector-illustration-softwares)  
+[Digital Illustration](#digital-illustration)  
+[Animation](#animation)  
+[Pixel Art](#pixel-art)
+[Internet Browser](#internet-browsers)  
+[Text/Code Editor](#textcode-editors)  
+[Desktop Publishing](#desktop-publishing)
+[3D Modelling and CAD](#3d-modelling-and-cad)    
+[Game Engines](#game-engines)  
+[WIP](#wip)
 
 ## Projects
 
@@ -33,7 +43,7 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
   - [Libresprite]() - 
   - [Piskel](https://www.piskelapp.com/) - Paint.NET is image and photo editing software for PCs that run Windows. Paint.NET is exclusive to Windows only
 
-### Browsers
+### Internet Browsers
   - [Librewolf](https://librewolf.net/) - A custom version of Firefox, focused on privacy, security and freedom. Firefox without the opt-out AI features
 
 ### Text/Code Editors
@@ -58,5 +68,5 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
   - [Godot](https://godotengine.org/) - Your free, open‑source game engine to Develop your 2D & 3D games, cross-platform projects, or even XR ideas!.
   - [Armory Engine](https://armory3d.org/engine/) - A free and open source 3D game engine focused on portability, and perfomance. Armory Engine is a blender addon.
 
-
+### WIP
 - [wcap](https://github.com/mmozeiko/wcap) - wcap is a very simple but efficient screen recording utility for Windows.  
