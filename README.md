@@ -14,7 +14,7 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
 [Pixel Art](#pixel-art)
 [Internet Browser](#internet-browsers)  
 [Text/Code Editor](#textcode-editors)  
-[Desktop Publishing](#desktop-publishing)
+[Desktop Publishing](#desktop-publishing)  
 [3D Modelling and CAD](#3d-modelling-and-cad)    
 [Game Engines](#game-engines)  
 [WIP](#wip)
