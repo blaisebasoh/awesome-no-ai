@@ -1,8 +1,8 @@
 # Awesome no-AI
 A curated list of AI free softwares and tools.
 
-This is not a list of softwares not using AI in their development since it will be a very difficult and almost impossible list to find, If stated by the developers, it'll be indicated here.
-This is a list of softwares with zero [generative AI](https://en.wikipedia.org/wiki/Generative_AI) features (because they're now overly unnecessary forced into every piece of software).
+This is not a list of softwares not using AI in their development since it will be a very difficult and almost impossible list to curate, If stated by the developers, it'll be indicated here.  
+This is a list of softwares with zero [Generative AI](https://en.wikipedia.org/wiki/Generative_AI) features (because they're now overly unnecessary forced into every piece of software).
 
 ![Alt Anti Generative AI Pixel Art](./images/anti_gen_ai_poster.png)
 
@@ -28,10 +28,11 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
   - [Inkscape](https://inkscape.org/) - A free and open source design and vector editing software
 
 ### Digital Illustration
-  - [Krita](https://krita.org/en/) - A free and open source digital painting sofware for painters, animators, comic book/manga creators etc.
+  - [Krita](https://krita.org/) - A free and open source digital painting sofware for painters, animators, comic book/manga creators etc.
   - [PixieEditor](https://pixieditor.net/) - 
   - [Paint.NET](https://paint.net/) - 
   - [FileAlpaca](https://firealpaca.com/) - 
+  - [Procreate]() - IOS Exclusive
 
 ### Animation 
   - [Tahoma2D](https://tahoma2d.org/) - 
@@ -44,8 +45,9 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
   - [Piskel](https://www.piskelapp.com/) - Paint.NET is image and photo editing software for PCs that run Windows. Paint.NET is exclusive to Windows only
 
 ### Internet Browsers
-  - [Librewolf](https://librewolf.net/) - A custom version of Firefox, focused on privacy, security and freedom. Firefox without the opt-out AI features
-
+  - [Librewolf](https://librewolf.net/) - A custom version of Firefox, focused on privacy, security and freedom. Firefox without the opt-out AI features. `personal favourite`
+  - [Vivaldi](https://vivaldi.com/) - A cross platform feature packed browser focused on privacy, security and customisability. <!-- by u/Over_Echo_6455 -->
+  
 ### Text/Code Editors
   - [Vim](https://www.vim.org/) - Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient. It is included as "vi" with most UNIX systems and with Apple OS X.
   - [Neovim](https://neovim.io/) - hyperextensible Vim-based text editor.
@@ -68,5 +70,6 @@ This is a list of softwares with zero [generative AI](https://en.wikipedia.org/w
   - [Godot](https://godotengine.org/) - Your free, open‑source game engine to Develop your 2D & 3D games, cross-platform projects, or even XR ideas!.
   - [Armory Engine](https://armory3d.org/engine/) - A free and open source 3D game engine focused on portability, and perfomance. Armory Engine is a blender addon.
 
+<!-- what do you call it? miscelleneous? i can get the spelling right. -->
 ### WIP
 - [wcap](https://github.com/mmozeiko/wcap) - wcap is a very simple but efficient screen recording utility for Windows.  
